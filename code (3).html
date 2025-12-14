@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cute Confession Card</title>
+    <style>
+        body { 
+            font-family: 'Comic Sans MS', cursive, sans-serif; /* Cute, playful font */
+            background: linear-gradient(to bottom, pink, #ffb6c1); /* Soft pink gradient for extra cuteness */
+            text-align: center; 
+            padding: 50px; 
+            margin: 0; 
+        }
+        .confession { 
+            max-width: 600px; 
+            margin: auto; 
+            background: #fff0f5; /* Light pink card background */
+            padding: 30px; 
+            border-radius: 20px; 
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2); 
+            border: 3px solid #ff69b4; /* Pink border */
+            position: relative;
+        }
+        .confession::before {
+            content: "💖"; /* Heart emoji at the top */
+            font-size: 2em;
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        .confession::after {
+            content: "🌸"; /* Flower emoji at the bottom */
+            font-size: 2em;
+            position: absolute;
+            bottom: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        p {
+            font-size: 1.2em;
+            color: #d63384; /* Soft pink text */
+            line-height: 1.6;
+        }
+        .play-button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #ff69b4;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 1em;
+        }
+        .play-button:hover {
+            background-color: #d63384;
+        }
+    </style>
+</head>
+<body>
+    <div class="confession">
+        <p>💕 yoo broo! it's been about a week of talking, you always make me curious about what makes you smile and your favorite thing. I'm excited to learn about you. And hey! I'm always here for you ever need someone to chat with just hit me up! I know life's got its ups and downs, especially with school stuff, but remember you can totally do it. You've got the strength to crush those goals and make things happen fighting! 💕</p>
+        <button class="play-button" onclick="playMusic()">🎶 Play Music 🎶</button>
+    </div>
+    
+    <!-- Background Music: Aphrodite by The Ridleys (Your YouTube Link) -->
+    <iframe id="music-player" width="0" height="0" src="https://www.youtube.com/embed/witGo_Bs_N4?autoplay=0&loop=1&playlist=witGo_Bs_N4&controls=0&mute=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen style="display: none;"></iframe>
+    
+    <script>
+        function playMusic() {
+            var iframe = document.getElementById('music-player');
+            iframe.src = iframe.src.replace('autoplay=0', 'autoplay=1'); // Enable autoplay on click
+        }
+    </script>
+</body>
+</html>
